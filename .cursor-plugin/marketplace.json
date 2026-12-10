@@ -1,0 +1,12 @@
+{
+  "name": "joca",
+  "plugins": [
+    {
+      "name": "joca-agendamento",
+      "description": "Regras de atendimento para marcar consultas veterinárias: coletar dados, conferir cadastro do tutor, oferecer só horários reais e confirmar apenas com o identificador do agendamento.",
+      "category": "agendamento",
+      "keywords": ["veterinária", "agendamento", "clínica", "joca"],
+      "source": "./plugins/joca-agendamento"
+    }
+  ]
+}

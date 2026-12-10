@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "joca-agendamento",
+  "version": "1.0.0",
+  "description": "Regras de atendimento para marcar consultas veterinárias, sem inventar horário e sem confirmar sem identificador.",
+  "author": { "name": "ZiiZ" },
+  "keywords": ["veterinária", "agendamento", "joca"]
+}
