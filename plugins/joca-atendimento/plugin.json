@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "joca-atendimento",
+  "version": "1.0.0",
+  "description": "Atendimento acolhedor a tutores de animais, com triagem de urgência e passagem para a equipe.",
+  "author": {
+    "name": "ZiiZ"
+  },
+  "keywords": [
+    "veterinária",
+    "atendimento",
+    "joca"
+  ]
+}

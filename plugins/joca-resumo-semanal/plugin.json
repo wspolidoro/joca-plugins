@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "joca-resumo-semanal",
+  "version": "1.0.0",
+  "description": "Resumo semanal da clínica para o dono, com o que precisa de decisão.",
+  "author": {
+    "name": "ZiiZ"
+  },
+  "keywords": [
+    "veterinária",
+    "gestão",
+    "joca"
+  ]
+}

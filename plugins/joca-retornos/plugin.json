@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "joca-retornos",
+  "version": "1.0.0",
+  "description": "Lembretes de retorno, vacina e vermífugo com respeito a quem não quer receber.",
+  "author": {
+    "name": "ZiiZ"
+  },
+  "keywords": [
+    "veterinária",
+    "retorno",
+    "vacina",
+    "joca"
+  ]
+}

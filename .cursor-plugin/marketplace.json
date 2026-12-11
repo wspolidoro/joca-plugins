@@ -5,8 +5,65 @@
       "name": "joca-agendamento",
       "description": "Regras de atendimento para marcar consultas veterinárias: coletar dados, conferir cadastro do tutor, oferecer só horários reais e confirmar apenas com o identificador do agendamento.",
       "category": "agendamento",
-      "keywords": ["veterinária", "agendamento", "clínica", "joca"],
+      "keywords": [
+        "veterinária",
+        "agendamento",
+        "clínica",
+        "joca"
+      ],
       "source": "./plugins/joca-agendamento"
+    },
+    {
+      "name": "joca-atendimento",
+      "description": "Como atender tutores com acolhimento: identificar urgência, responder só o que a clínica informou, nunca dar diagnóstico e passar para a equipe na hora certa.",
+      "category": "atendimento",
+      "keywords": [
+        "veterinária",
+        "atendimento",
+        "whatsapp",
+        "urgência",
+        "joca"
+      ],
+      "source": "./plugins/joca-atendimento"
+    },
+    {
+      "name": "joca-retornos",
+      "description": "Lembretes de retorno, vacina e vermífugo: quem avisar, quando, com que texto e como respeitar quem não quer receber.",
+      "category": "relacionamento",
+      "keywords": [
+        "veterinária",
+        "retorno",
+        "vacina",
+        "lembrete",
+        "joca"
+      ],
+      "source": "./plugins/joca-retornos"
+    },
+    {
+      "name": "joca-documentos",
+      "description": "Rascunhos de documentos da clínica (atestado, termo de consentimento, orientações pós-consulta) para o veterinário revisar e assinar.",
+      "category": "documentos",
+      "keywords": [
+        "veterinária",
+        "documentos",
+        "atestado",
+        "termo",
+        "joca"
+      ],
+      "source": "./plugins/joca-documentos"
+    },
+    {
+      "name": "joca-resumo-semanal",
+      "description": "Resumo da semana da clínica para o dono: atendimentos, agenda, faltas, retornos pendentes e o que precisa de decisão.",
+      "category": "gestao",
+      "keywords": [
+        "veterinária",
+        "gestão",
+        "relatório",
+        "semana",
+        "joca"
+      ],
+      "source": "./plugins/joca-resumo-semanal"
     }
   ]
 }
