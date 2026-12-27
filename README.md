@@ -1,6 +1,6 @@
 # Joca Plugins
 
-Catálogo de aplicativos do Joca para agentes de clínicas veterinárias. Cada pasta em `plugins/` é um plugin no formato Agent Plugins: um `plugin.json`, habilidades em `skills/` e, quando há integração, um `mcp.json` que aponta para um servidor MCP seguro (HTTPS) do Joca.
+Catálogo de aplicativos do Joca para agentes de clínicas veterinárias. Cada pasta em `plugins/` é um plugin no formato Agent Plugins: um `plugin.json`, habilidades em `skills/` e, quando há integração, um `mcp.json` que aponta para um servidor MCP seguro em HTTPS.
 
 O índice que o Joca lê é `.cursor-plugin/marketplace.json`.
 
@@ -13,6 +13,7 @@ O índice que o Joca lê é `.cursor-plugin/marketplace.json`.
 | `joca-retornos` | Lembretes de retorno, vacina e vermífugo, com horário certo e respeito a quem não quer receber. | Disponível (habilidade) |
 | `joca-documentos` | Rascunho de atestado, termo e orientações para o veterinário revisar e assinar. | Disponível (habilidade) |
 | `joca-resumo-semanal` | Resumo da semana para o dono, com o que precisa de decisão. | Disponível (habilidade) |
+| `joca-eugencia` | Conteúdo veterinário no eugenc.ia.br: calendário do nicho, carrossel com regras do CFMV e publicação só depois da aprovação do dono. Requer a chave de API do eugenc.ia.br no cofre da clínica. | Disponível (habilidade + MCP) |
 
 ## Em preparação
 AgendaMedx (agenda), Elor.ia (atendimento), Hub com SimplesVet (tutores e pets), DocMedx e Assinia (documentos), Estante (parceiros).
