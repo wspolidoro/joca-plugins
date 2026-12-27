@@ -64,6 +64,21 @@
         "joca"
       ],
       "source": "./plugins/joca-resumo-semanal"
+    },
+    {
+      "name": "joca-eugencia",
+      "description": "Conteúdo veterinário no eugenc.ia.br: calendário do nicho, carrossel com regras do CFMV, prévia para o dono e publicação só depois da aprovação. Requer a chave de API do eugenc.ia.br.",
+      "category": "marketing",
+      "keywords": [
+        "veterinária",
+        "marketing",
+        "conteúdo",
+        "carrossel",
+        "instagram",
+        "eugencia",
+        "joca"
+      ],
+      "source": "./plugins/joca-eugencia"
     }
   ]
 }

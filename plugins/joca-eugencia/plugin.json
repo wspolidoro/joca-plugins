@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "joca-eugencia",
+  "version": "1.0.0",
+  "displayName": "Eugenc.ia",
+  "description": "Conteúdo veterinário no eugenc.ia.br: consultar marcas e calendário do nicho, gerar carrossel com regras do CFMV e só agendar ou publicar depois da aprovação explícita do dono da clínica. Requer a chave de API do eugenc.ia.br (EUGENCIA_API_KEY) no cofre da clínica.",
+  "author": {
+    "name": "ZiiZ"
+  },
+  "homepage": "https://eugenc.ia.br",
+  "keywords": [
+    "veterinária",
+    "marketing",
+    "conteúdo",
+    "carrossel",
+    "instagram",
+    "eugencia",
+    "joca"
+  ]
+}

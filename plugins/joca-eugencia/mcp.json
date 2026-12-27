@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
+  "mcpServers": {
+    "eugencia": {
+      "type": "streamable-http",
+      "url": "https://eugenc.ia.br/mcp",
+      "headers": {
+        "Authorization": "Bearer ${EUGENCIA_API_KEY}"
+      }
+    }
+  }
+}
